@@ -169,4 +169,4 @@ Tests cover:
 - Database credentials are stored in a `.env` file, excluded from version control via `.gitignore`.
 
 ## Author
-Sophie Umutoni# POS
+Divine Igihozo# POS
